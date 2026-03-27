@@ -1,0 +1,15 @@
+[
+  {
+    "slug": "bereishis",
+    "parshaName": "Bereishis",
+    "published": true,
+    "entries": [
+      {
+        "id": "bereishis-1",
+        "title": "Rabbi Kaplan — Bereishis Insight",
+        "pdfUrl": "/pdfs/bereishis/bereishis-insight.pdf",
+        "createdAt": "2026-03-27"
+      }
+    ]
+  }
+] 
